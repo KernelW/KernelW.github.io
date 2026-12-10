@@ -8,7 +8,7 @@ Website: https://kernelw.github.io/
 
 - Home: biography, recent work, and activities.
 - Research: superconductivity, 2D materials, quantum simulation, and quantum criticality.
-- Publications: 23 papers and preprints, with year filters.
+- Publications: 24 papers and preprints, with year filters.
 - About: academic background, talks, and contact details.
 
 Primary publication links and migration notes are in `content-sources.json`. 
